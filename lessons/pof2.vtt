@@ -1,0 +1,238 @@
+WEBVTT
+
+00:00:00.249 --> 00:00:02.591
+Welcome to Silver Arrows E-Learning Academy.
+
+00:00:03.677 --> 00:00:09.267
+Chapter two of Principles of Flight explores the atmosphere and how physical air properties generate lift.
+
+00:00:09.482 --> 00:00:12.469
+Air density describes the mass of air per unit volume,
+
+00:00:12.469 --> 00:00:15.733
+governing mass flow over the wings in kilograms per second.
+
+00:00:16.058 --> 00:00:18.828
+When density drops, mass flow decreases unless the
+
+00:00:18.828 --> 00:00:21.930
+aeroplane flies faster through the air to maintain lift.
+
+00:00:22.157 --> 00:00:25.082
+Because air has mass, moving air carries kinetic
+
+00:00:25.082 --> 00:00:28.372
+energy; at one hundred knots, it can damage buildings.
+
+00:00:28.782 --> 00:00:31.299
+Air is a compressible fluid with low viscosity,
+
+00:00:31.299 --> 00:00:34.887
+flowing easily toward lower pressure under small force differences.
+
+00:00:35.395 --> 00:00:39.510
+Atmospheric weight compresses lower layers where most mass resides; pressure
+
+00:00:39.510 --> 00:00:43.841
+falls steadily with height, while temperature drops to thirty-six thousand feet.
+
+00:00:44.743 --> 00:00:47.976
+Static pressure, symbol p, results from the weight of air
+
+00:00:47.976 --> 00:00:51.436
+above and acts equally on all surfaces, even when stationary.
+
+00:00:51.981 --> 00:00:55.877
+Its SI unit is newton per square metre or pascal, while aviation
+
+00:00:55.877 --> 00:01:01.296
+uses hectopascals or millibars, averaging roughly one thousand hectopascals at sea level.
+
+00:01:01.536 --> 00:01:07.836
+Temperature is measured in Celsius or kelvin, where zero degrees Celsius equals two hundred seventy-three kelvin.
+
+00:01:08.161 --> 00:01:10.806
+Air density, symbol rho in kilograms per cubic
+
+00:01:10.806 --> 00:01:14.658
+metre, is proportional to pressure divided by absolute temperature.
+
+00:01:15.056 --> 00:01:19.995
+Density decreases when pressure falls, temperature rises, or humidity increases,
+
+00:01:19.995 --> 00:01:23.514
+as water vapour is only five-eighths as dense as dry air.
+
+00:01:23.606 --> 00:01:30.164
+With increasing altitude, falling pressure dominates falling temperature, so air density decreases steadily with height.
+
+00:01:31.103 --> 00:01:35.135
+To calibrate pressure instruments and compare aircraft performance,
+
+00:01:35.135 --> 00:01:39.046
+aviation uses the ICAO International Standard Atmosphere, or ISA.
+
+00:01:39.469 --> 00:01:44.456
+At mean sea level, ISA defines fifteen degrees Celsius, one thousand thirteen point
+
+00:01:44.456 --> 00:01:49.023
+two five hectopascals, and one point two two five kilograms per cubic metre.
+
+00:01:49.023 --> 00:01:53.465
+In the troposphere, temperature falls at one point nine eight degrees Celsius,
+
+00:01:53.465 --> 00:01:58.020
+or roughly two degrees, per thousand feet up to thirty-six thousand ninety feet.
+
+00:01:58.246 --> 00:02:02.114
+Above this eleven-thousand-metre tropopause, the lapse rate is zero and
+
+00:02:02.114 --> 00:02:06.091
+temperature stays constant at minus fifty-six point five degrees Celsius.
+
+00:02:06.551 --> 00:02:09.633
+Relative density sigma falls from one point zero at
+
+00:02:09.633 --> 00:02:12.835
+sea level to zero point five three at twenty thousand
+
+00:02:12.835 --> 00:02:16.038
+feet, and zero point two five at forty thousand feet.
+
+00:02:16.240 --> 00:02:20.192
+High density altitude occurs when hot, low-pressure, or humid conditions
+
+00:02:20.192 --> 00:02:23.595
+make aerodrome air less dense than standard for its elevation.
+
+00:02:24.791 --> 00:02:27.626
+One cubic metre of air moving at true airspeed V
+
+00:02:27.626 --> 00:02:31.288
+carries kinetic energy equal to one half rho V squared joules.
+
+00:02:31.600 --> 00:02:36.303
+Bringing moving air to rest in a forward-facing tube converts kinetic energy into
+
+00:02:36.303 --> 00:02:40.658
+dynamic pressure: Q equals one half rho V squared newtons per square metre.
+
+00:02:40.848 --> 00:02:44.829
+At sea-level density of one point two two five and one hundred knots,
+
+00:02:44.829 --> 00:02:49.906
+or fifty-two metres per second, dynamic pressure is sixteen point five six hectopascals.
+
+00:02:50.660 --> 00:02:54.103
+Doubling speed to two hundred knots, or one hundred four metres
+
+00:02:54.103 --> 00:02:58.529
+per second, quadruples dynamic pressure to sixty-six point two five hectopascals.
+
+00:02:59.308 --> 00:03:05.719
+Since force equals pressure times area, dynamic pressure governs all aerodynamic forces and structural loads.
+
+00:03:06.707 --> 00:03:12.088
+Dynamic pressure cannot be measured alone at a pitot opening because static pressure is always present.
+
+00:03:12.425 --> 00:03:18.946
+A forward-facing pitot tube senses total or stagnation pressure, equal to static pressure plus dynamic pressure.
+
+00:03:19.235 --> 00:03:24.763
+A flush static vent positioned parallel to undisturbed airflow senses ambient static pressure separately.
+
+00:03:25.137 --> 00:03:27.658
+In Figure two point one, pitot pressure enters a
+
+00:03:27.658 --> 00:03:31.597
+sensitive diaphragm while static pressure fills the sealed instrument case.
+
+00:03:31.861 --> 00:03:37.769
+The opposing static pressures cancel out, so the diaphragm and pointer deflect purely with dynamic pressure.
+
+00:03:38.069 --> 00:03:42.031
+Thus, the Airspeed Indicator is a pressure gauge calibrated to ISA
+
+00:03:42.031 --> 00:03:46.233
+sea-level density of one point two two five kilograms per cubic metre.
+
+00:03:47.135 --> 00:03:51.622
+Four airspeed definitions link cockpit indications to actual speed through the air.
+
+00:03:51.763 --> 00:03:58.088
+Indicated Airspeed, or IAS, is the raw dial reading, subject to instrument error and position error.
+
+00:03:58.254 --> 00:04:02.401
+Position or pressure error occurs when flaps, landing gear, sideslip,
+
+00:04:02.401 --> 00:04:06.307
+angle of attack, or ground effect disturb airflow near the ports.
+
+00:04:06.644 --> 00:04:11.842
+Correcting IAS for instrument and position error produces Calibrated Airspeed, or CAS.
+
+00:04:12.399 --> 00:04:16.569
+At higher speeds, air compression in the pitot tube causes the ASI
+
+00:04:16.569 --> 00:04:22.193
+to over-read; correcting CAS for compressibility error gives Equivalent Airspeed, or EAS.
+
+00:04:22.726 --> 00:04:26.056
+True Airspeed equals EAS divided by the square root
+
+00:04:26.056 --> 00:04:29.646
+of relative density sigma; at forty thousand feet where
+
+00:04:29.646 --> 00:04:32.715
+sigma is zero point two five, TAS is twice EAS.
+
+00:04:33.887 --> 00:04:36.141
+The speed of sound depends on the square
+
+00:04:36.141 --> 00:04:39.465
+root of absolute air temperature, decreasing in colder air.
+
+00:04:39.569 --> 00:04:43.382
+At ISA sea level of fifteen degrees Celsius, sound travels at
+
+00:04:43.382 --> 00:04:47.757
+three hundred forty metres per second, or six hundred sixty knots TAS.
+
+00:04:48.229 --> 00:04:52.238
+Mach number M is the ratio of True Airspeed to the local speed of sound.
+
+00:04:52.514 --> 00:04:55.974
+Critical Mach number, M-crit, is the flight Mach number when
+
+00:04:55.974 --> 00:04:59.549
+airflow over any part of the aeroplane first reaches Mach one.
+
+00:04:59.691 --> 00:05:04.842
+Low-speed designations like V-S, V-one, V-R, and V-two are based on CAS,
+
+00:05:04.842 --> 00:05:09.349
+while high-speed limit V-M-O is based on EAS, all flown as IAS.
+
+00:05:10.509 --> 00:05:16.956
+In summary: dynamic pressure Q equals one half rho V squared, quadrupling whenever true airspeed doubles.
+
+00:05:17.281 --> 00:05:23.079
+Air density falls with lower pressure, higher temperature, higher humidity, and increasing altitude.
+
+00:05:23.490 --> 00:05:27.766
+At take-off, low pressure, high temperature, or high humidity require
+
+00:05:27.766 --> 00:05:31.237
+greater TAS to obtain the same dynamic pressure and IAS.
+
+00:05:31.733 --> 00:05:37.421
+Climbing at constant IAS maintains constant dynamic pressure while TAS increases as density falls.
+
+00:05:37.758 --> 00:05:41.974
+The ASI is a pressure gauge where IAS corrects through CAS and
+
+00:05:41.974 --> 00:05:46.326
+EAS to TAS, while Mach number compares TAS to local sonic speed.
+
+00:05:47.104 --> 00:05:48.098
+Thank you.

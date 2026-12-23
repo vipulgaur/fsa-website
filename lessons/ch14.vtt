@@ -1,0 +1,190 @@
+WEBVTT
+
+00:00:00.499 --> 00:00:02.841
+Welcome to Silver Arrows E-Learning Academy.
+
+00:00:03.249 --> 00:00:08.221
+Chapter fourteen explores how airspace is divided, controlled, classified and
+
+00:00:08.221 --> 00:00:13.580
+used. These structures determine pilot services, clearances and traffic separation.
+
+00:00:14.114 --> 00:00:18.397
+States divide airspace into Flight Information Regions, or FIRs, providing
+
+00:00:18.397 --> 00:00:23.086
+flight information and alerting services through associated Area Control Centres.
+
+00:00:23.484 --> 00:00:29.115
+FIR boundaries may follow borders or practical geographical lines. Inside an FIR are
+
+00:00:29.115 --> 00:00:35.617
+control areas, control zones, aerodrome traffic zones and prohibited, restricted or danger areas.
+
+00:00:35.991 --> 00:00:39.464
+We will compare those structures, examine classes A through
+
+00:00:39.464 --> 00:00:43.407
+G, explain navigation performance and decode ATS route designators.
+
+00:00:44.026 --> 00:00:48.072
+Remember: an FIR does not automatically provide ATC separation.
+
+00:00:48.693 --> 00:00:54.000
+An FIR may split vertically into a lower region and an Upper Information Region, or UIR.
+
+00:00:54.448 --> 00:00:58.623
+The chapter specifies FL195 in Europe and FL180 in the
+
+00:00:58.623 --> 00:01:02.489
+United States; the UIR base is a VFR flight level.
+
+00:01:02.691 --> 00:01:07.582
+Upper traffic typically transits; lower traffic climbs, descends or approaches.
+
+00:01:08.079 --> 00:01:12.504
+Open FIR provides flight information and alerting, not automatic separation.
+
+00:01:13.025 --> 00:01:16.200
+Oceanic Control Areas may be designated above FL55,
+
+00:01:16.200 --> 00:01:20.870
+using special procedures where surveillance and communications are limited.
+
+00:01:21.209 --> 00:01:24.718
+Controlled airspace here comprises control areas and control
+
+00:01:24.718 --> 00:01:27.877
+zones, with a generally accepted upper limit of FL660.
+
+00:01:28.803 --> 00:01:34.491
+A control area, or CTA, serves en-route traffic; an airway is a corridor-shaped CTA.
+
+00:01:34.926 --> 00:01:39.462
+Its base is at least 200 metres, or 700 feet, above ground.
+
+00:01:39.725 --> 00:01:44.604
+A control zone, or CTR, protects arrivals and departures from the surface.
+
+00:01:45.040 --> 00:01:47.966
+It normally extends at least five nautical miles along
+
+00:01:47.966 --> 00:01:51.218
+approach directions and meets the CTA base when overlapping.
+
+00:01:51.714 --> 00:01:57.843
+Area Control Centres handle en-route traffic, approach units terminal traffic, and towers aerodrome operations.
+
+00:01:58.562 --> 00:02:01.701
+Airspace classes establish flight permissions and separation.
+
+00:02:02.185 --> 00:02:08.155
+Class A permits IFR only; Class B permits IFR and VFR, separating every flight.
+
+00:02:08.455 --> 00:02:11.910
+In Class C, IFR is separated from IFR and VFR;
+
+00:02:11.910 --> 00:02:16.643
+VFR is separated from IFR and informed about other VFR traffic.
+
+00:02:17.017 --> 00:02:22.055
+Class D separates IFR from IFR, supplying traffic information for other combinations.
+
+00:02:22.748 --> 00:02:27.958
+Class E controls and separates IFR from IFR, but VFR normally needs no clearance.
+
+00:02:28.369 --> 00:02:32.353
+Under this classification, Class E cannot be used for control zones.
+
+00:02:32.802 --> 00:02:37.114
+Class F provides advisory service to participating IFR traffic,
+
+00:02:37.114 --> 00:02:41.015
+but no ATC clearance; IFR flights must file flight plans.
+
+00:02:41.389 --> 00:02:44.797
+Class G provides flight information without ATC separation.
+
+00:02:45.318 --> 00:02:51.582
+VFR may operate without continuous two-way radio in E, F and G, subject to local rules.
+
+00:02:51.870 --> 00:02:57.299
+Below FL100, 250 knots indicated airspeed applies to VFR in C and all
+
+00:02:57.299 --> 00:03:01.626
+flights in D through G, not generally to B or IFR in C.
+
+00:03:01.817 --> 00:03:05.286
+Special VFR may be cleared in eligible control zones.
+
+00:03:05.736 --> 00:03:13.286
+Required Navigation Performance, or RNP, specifies lateral accuracy for at least 95 percent of operating time.
+
+00:03:13.489 --> 00:03:16.297
+RNP4 means four nautical miles of containment.
+
+00:03:16.769 --> 00:03:20.201
+States set requirements using Regional Air Navigation Agreements.
+
+00:03:20.600 --> 00:03:25.139
+For North Atlantic RNP20 tracks, allow twenty nautical miles from the first
+
+00:03:25.139 --> 00:03:29.376
+centre line, twenty as a buffer, and twenty to the second centre line.
+
+00:03:29.554 --> 00:03:32.006
+Total spacing is sixty nautical miles.
+
+00:03:32.344 --> 00:03:35.617
+This combines navigation containment with a safety margin.
+
+00:03:36.018 --> 00:03:39.732
+Airways link control areas, though fixed corridors cause congestion.
+
+00:03:40.241 --> 00:03:43.907
+Traditional routes followed VORs; RNAV uses waypoints.
+
+00:03:44.379 --> 00:03:48.118
+Routes may be regional or domestic, conventional or RNAV.
+
+00:03:48.627 --> 00:03:52.378
+ATS designators combine letters and numbers from one to 999.
+
+00:03:53.439 --> 00:03:57.337
+Prefix U means upper, S supersonic and K low-level helicopter.
+
+00:03:57.858 --> 00:04:02.063
+Suffix F marks advisory routes; G marks flight-information routes.
+
+00:04:02.302 --> 00:04:09.216
+RNP1 suffix Y applies at or above FL200, with a 22.5-nautical-mile turning radius.
+
+00:04:09.577 --> 00:04:14.272
+Suffix Z applies at or below FL190 with a fifteen-nautical-mile radius.
+
+00:04:14.734 --> 00:04:16.194
+Remember six essentials.
+
+00:04:16.691 --> 00:04:19.817
+First, FIR membership does not guarantee separation.
+
+00:04:20.338 --> 00:04:24.629
+Second, CTAs serve en-route flights; CTRs start at the surface.
+
+00:04:25.052 --> 00:04:27.811
+Third, class determines clearance and separation.
+
+00:04:28.319 --> 00:04:31.238
+Fourth, advisory information is not a clearance.
+
+00:04:31.648 --> 00:04:33.978
+Fifth, check speed limits and restrictions.
+
+00:04:34.585 --> 00:04:37.859
+Sixth, RNP and route designators shape navigation.
+
+00:04:38.380 --> 00:04:42.425
+Check NOTAMs for changes to prohibited, restricted and danger areas.
+
+00:04:43.137 --> 00:04:44.131
+Thank you.
